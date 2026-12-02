@@ -12,7 +12,7 @@ IT professional and entrepreneur with 30+ years of experience in IT infrastructu
 
 Currently specializing in AI & Machine Learning Engineering at Teknikhögskolan, Sweden (2025–2027).
 
-Working as an **AI Engineering Intern at Grantigo**, focusing on AI development, research, testing and evaluation.
+Currently working as an **AI Engineering Intern at Grantigo**, focusing on applied AI development, technical research, LLM testing, evaluation and experimentation.
 
 Passionate about bridging traditional IT engineering with modern AI systems — from hardware architecture and infrastructure to intelligent applications and autonomous agents.
 
@@ -27,7 +27,18 @@ Passionate about bridging traditional IT engineering with modern AI systems — 
 - Local LLM Inference & Optimization
 - AI Research & Technical Experimentation
 
-## 💻 Technologies & Tools
+## 📂 Selected Projects
+
+| Project | Focus |
+| --- | --- |
+| [LiteLLM Prompt Injection Guard](https://github.com/IgorKPetersson/litellm-prompt-injection-guard) | AI Security & Prompt Injection |
+| [BookMatch AI](https://github.com/IgorKPetersson/bookmatch-ai) | Applied AI & Application Development |
+| [Research Feed Assistant](https://github.com/IgorKPetersson/since-research-feedassistant) | AI & Research Automation |
+| [Self-Evolving Harness](https://github.com/IgorKPetersson/Homework-13-self-evolving-harness) | AI Agents & Experimentation |
+| [Safety Evaluations](https://github.com/IgorKPetersson/Homework-12-safety-evals) | AI Safety & Evaluation |
+| [K3s Cluster](https://github.com/IgorKPetersson/k3s-cluster) | Kubernetes, Infrastructure & DevOps |
+
+## 💻 Technical Skills & Technology Stack
 
 ### Programming & Development
 
@@ -109,17 +120,6 @@ Passionate about bridging traditional IT engineering with modern AI systems — 
 - Neural networks & transformer architectures
 - Artificial General Intelligence (AGI)
 - Moore's Law & the evolution of computing
-
-## 📂 Selected Projects
-
-| Project | Focus |
-| --- | --- |
-| [LiteLLM Prompt Injection Guard](https://github.com/IgorKPetersson/litellm-prompt-injection-guard) | AI Security & Prompt Injection |
-| [BookMatch AI](https://github.com/IgorKPetersson/bookmatch-ai) | Applied AI & Application Development |
-| [Research Feed Assistant](https://github.com/IgorKPetersson/since-research-feedassistant) | AI & Research Automation |
-| [Self-Evolving Harness](https://github.com/IgorKPetersson/Homework-13-self-evolving-harness) | AI Agents & Experimentation |
-| [Safety Evaluations](https://github.com/IgorKPetersson/Homework-12-safety-evals) | AI Safety & Evaluation |
-| [K3s Cluster](https://github.com/IgorKPetersson/k3s-cluster) | Kubernetes, Infrastructure & DevOps |
 
 ## ✍️ Writing & Research
 
