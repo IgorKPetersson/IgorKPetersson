@@ -1,12 +1,12 @@
 
-# 👋 Hi, I'm Igor Petersson
+# Hi, I'm Igor Petersson
 
 ### AI & ML Engineering | Agentic AI | DevOps | AI Research
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igorkennethpetersson/)
 [![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://igorpetersson.substack.com/)
 
-## 🧠 About Me
+## About Me
 
 IT professional and entrepreneur with 30+ years of experience in IT infrastructure, system integration, digital transformation, technical problem-solving and business operations.
 
@@ -16,7 +16,7 @@ Currently working as an **AI Engineering Intern at Grantigo**, focusing on appli
 
 Passionate about bridging traditional IT engineering with modern AI systems — from hardware architecture and infrastructure to intelligent applications and autonomous agents.
 
-## 🚀 Current Focus
+## Current Focus
 
 - Agentic AI & Multi-Agent Systems
 - LLM Engineering, Testing & Evaluation
@@ -27,7 +27,7 @@ Passionate about bridging traditional IT engineering with modern AI systems — 
 - Local LLM Inference & Optimization
 - AI Research & Technical Experimentation
 
-## 📂 Selected Projects
+## Selected Projects
 
 | Project | Focus |
 | --- | --- |
@@ -38,7 +38,7 @@ Passionate about bridging traditional IT engineering with modern AI systems — 
 | [Safety Evaluations](https://github.com/IgorKPetersson/Homework-12-safety-evals) | AI Safety & Evaluation |
 | [K3s Cluster](https://github.com/IgorKPetersson/k3s-cluster) | Kubernetes, Infrastructure & DevOps |
 
-## 💻 Technical Skills & Technology Stack
+## Technical Skills & Technology Stack
 
 ### Programming & Development
 
@@ -121,7 +121,7 @@ Passionate about bridging traditional IT engineering with modern AI systems — 
 - Artificial General Intelligence (AGI)
 - Moore's Law & the evolution of computing
 
-## ✍️ Writing & Research
+## Writing & Research
 
 I write about artificial intelligence, emerging technologies and the evolution of AI systems on Substack.
 
@@ -136,7 +136,7 @@ I write about artificial intelligence, emerging technologies and the evolution o
 
 Previous professional experience includes assignments involving Pfizer, Hewlett Packard, Sony Ericsson, ABB, Ramböll and other organizations.
 
-## 🌐 Connect With Me
+## Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/igorkennethpetersson/)
 - [Substack](https://igorpetersson.substack.com/)
